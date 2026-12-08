@@ -165,3 +165,8 @@ h1 span { color:#a66aff; }
     display: flex !important;
     width: 100%;
 }
+
+/* Show chat input during conversations */
+.conversation:not(.hidden) ~ .composer-area {
+    display: block !important;
+}
