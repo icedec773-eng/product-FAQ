@@ -1,6 +1,6 @@
 // Product Assistant frontend for the n8n Chat Trigger.
 // Keep this URL as your n8n production Chat URL.
-const N8N_CHAT_URL = "https://velor.app.n8n.cloud/webhook/36a95220-c279-4f8b-a71f-e0ec999c281d/chat";
+const N8N_CHAT_URL = "https://decice.app.n8n.cloud/webhook/5a6d66af-7502-4c05-b7b7-30e6da6fb283/chat";
 
 const STORAGE_KEY = "velor-product-assistant-v1";
 const SESSION_KEY = "velor-product-assistant-session";
